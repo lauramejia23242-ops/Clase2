@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Producto más caro</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8bbd0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #c2185b;
+        }
+
+        .info {
+            font-size: 18px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Producto Más Caro</h1>
+
+        <div th:if="${producto != null}">
+            <div class="info">Nombre: <span th:text="${producto.nombre}"></span></div>
+            <div class="info">Precio: <span th:text="${producto.precio}"></span></div>
+            <div class="info">Marca: <span th:text="${producto.marca}"></span></div>
+        </div>
+
+        <div th:if="${producto == null}">
+            No hay productos
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

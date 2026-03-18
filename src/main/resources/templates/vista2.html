@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Estadísticas</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8bbd0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #c2185b;
+            text-align: center;
+        }
+
+        .item {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Estadísticas de Compras</h1>
+
+        <div class="item">Conteo: <span th:text="${conteo}"></span></div>
+        <div class="item">Suma: <span th:text="${suma}"></span></div>
+        <div class="item">Promedio: <span th:text="${promedio}"></span></div>
+        <div class="item">Mínimo: <span th:text="${min}"></span></div>
+        <div class="item">Máximo: <span th:text="${max}"></span></div>
+    </div>
+</div>
+
+</body>
+</html>

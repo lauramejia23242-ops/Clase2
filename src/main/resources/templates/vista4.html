@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Validaciones</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8bbd0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #c2185b;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Validaciones</h1>
+
+        <p>Sin productos: <span th:text="${sinProductos}"></span></p>
+        <p>Más de uno: <span th:text="${masDeUno}"></span></p>
+        <p>Ninguno más de 3: <span th:text="${ningunoMasDeTres}"></span></p>
+    </div>
+</div>
+
+</body>
+</html>
